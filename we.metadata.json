@@ -1,6 +1,5 @@
 {
   "name": "plus4-demo",
-  "product": "c64-demo",
   "title": "Teletype Games Plus/4 Demo",
   "author": "Teletype Games",
   "desc": "A Commodore Plus/4 title card in 6502 assembly: the Teletype Games title with a gold colour wash driven by the TED raster beam, a blinking prompt, and a clean return to BASIC on any key.",
